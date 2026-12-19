@@ -1,5 +1,5 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/workshee/pt-getindonesia/
+    - export DEPLOYPATH=/home/getindo1/public_html/
     - /bin/cp -R * $DEPLOYPATH
